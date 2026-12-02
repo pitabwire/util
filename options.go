@@ -97,7 +97,7 @@ func newBaseHandler(writer io.Writer, opts *logOptions) slog.Handler {
 			Level:     opts.level,
 		})
 	}
-	return tint.NewHandler(writer, &tint.Options{
+	return tint.NewTextHandler(writer, &tint.Options{
 		AddSource:  opts.addSource,
 		Level:      opts.level,
 		TimeFormat: opts.timeFormat,
